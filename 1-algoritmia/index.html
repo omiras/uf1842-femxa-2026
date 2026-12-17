@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algoritmia · Diferencia de edad</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 1.25rem;
+      font: 1rem/1.6 system-ui, sans-serif;
+      color: #233244;
+      background: #f3f6fa;
+    }
+
+    main {
+      max-width: 46rem;
+      margin: 1rem auto;
+      padding: clamp(1rem, 4vw, 2rem);
+      border: 1px solid #d5deea;
+      border-radius: 0.75rem;
+      background: white;
+    }
+
+    h1, h2 {
+      margin-bottom: 0.5rem;
+      line-height: 1.25;
+      color: #173a62;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    p, ol, ul {
+      margin-top: 0.5rem;
+    }
+
+    ol, ul {
+      padding-left: 1.5rem;
+    }
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+
+    code, kbd {
+      padding: 0.1em 0.35em;
+      border-radius: 0.25rem;
+      background: #edf2f8;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Diferencia de edad</h1>
+    <p>Completa la función <code>loveDifference(age1, age2)</code> en el bloque <code>&lt;script&gt;</code> de este fichero. Recibe dos edades y devuelve cuántos años de diferencia hay entre ellas.</p>
+    <h2>Cómo comprobar tu función</h2>
+    <ol>
+      <li>Abre este archivo en el navegador.</li>
+      <li>Pulsa <kbd>F12</kbd> y selecciona la pestaña <strong>Consola</strong>.</li>
+      <li>Después de cada cambio, guarda el fichero, recarga la página y comprueba los resultados.</li>
+    </ol>
+    <h2>Casos de prueba</h2>
+    <ul>
+      <li>La primera edad es mayor: <code>loveDifference(25, 20)</code> debe devolver 5.</li>
+      <li>La segunda edad es mayor: <code>loveDifference(20, 25)</code> debe devolver 5.</li>
+      <li>Las edades son iguales: <code>loveDifference(30, 30)</code> debe devolver 0.</li>
+      <li>Las edades son más altas: <code>loveDifference(100, 80)</code> debe devolver 20.</li>
+    </ul>
+  </main>
+  <script>
+    function loveDifference(age1, age2) {
+      // Escribe aquí tu código dentro de la función.
+    }
+
+    console.log("Primera edad mayor (esperado: 5):", loveDifference(25, 20));
+    console.log("Segunda edad mayor (esperado: 5):", loveDifference(20, 25));
+    console.log("Edades iguales (esperado: 0):", loveDifference(30, 30));
+    console.log("Edades más altas (esperado: 20):", loveDifference(100, 80));
+
+    // BONUS: Implementa la función en una sola línea.
+  </script>
+</body>
+</html>
