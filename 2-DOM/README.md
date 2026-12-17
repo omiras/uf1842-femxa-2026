@@ -9,7 +9,7 @@ Implementa un paso de mensajes del _input_ a otro elemento HTML. Implementa tu s
 3. Muestra el mensaje en `#last-message`, sustituyendo el anterior.
 4. Vacía el campo después de mostrar el mensaje.
 
-[Vídeo funcionalidad esperada](https://oscarm.tinytake.com/msc/OTY5NzE2OV8yMzMyOTg5Mg)
+[Vídeo funcionalidad esperada](https://drive.google.com/file/d/1RREmLlUzLsdI1EE_d92AcbtruykuXbl9/view?usp=sharing)
 
 ## Rúbrica de corrección · 2,8 puntos
 
