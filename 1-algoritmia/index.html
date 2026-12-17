@@ -102,6 +102,11 @@
   <script>
     function loveDifference(age1, age2) {
       // Escribe aquí tu código dentro de la función.
+      if (age1 > age2) {
+        return age1-age2;
+      }
+
+      return age2-age1;
     }
 
     console.log("Primera edad mayor (esperado: 5):", loveDifference(25, 20));
