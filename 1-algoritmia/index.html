@@ -81,15 +81,17 @@
       <li>Las edades son iguales: <code>loveDifference(30, 30)</code> debe devolver 0.</li>
       <li>Las edades son más altas: <code>loveDifference(100, 80)</code> debe devolver 20.</li>
     </ul>
-    <h2>Rúbrica de corrección · 3 puntos</h2>
+    <h2>Rúbrica de corrección · 2,8 puntos</h2>
     <p>Se otorgan 0 puntos en cada criterio cuando falta la evidencia parcial indicada.</p>
     <table>
       <thead>
           <tr><th scope="col">Criterio</th><th scope="col">Puntos</th><th scope="col">Evidencia para la puntuación completa</th><th scope="col">Puntuación parcial</th></tr>
       </thead>
       <tbody>
-          <tr><th scope="row">Diferencia entre edades distintas</th><td>2,00</td><td>Usa las dos edades recibidas y devuelve la diferencia numérica positiva en ambos órdenes, también con otros valores distintos.</td><td><strong>1,00</strong> si calcula correctamente la diferencia solo cuando la primera edad es mayor o solo cuando la segunda es mayor.</td></tr>
-          <tr><th scope="row">Edades iguales</th><td>1,00</td><td>Devuelve el número cero cuando se pasan dos edades iguales, también con otros valores iguales.</td><td><strong>0,50</strong> si obtiene el valor correcto, pero lo muestra en consola o lo devuelve como texto.</td></tr>
+          <tr><th scope="row">Primera edad mayor</th><td>0,70</td><td>Devuelve 5 para <code>loveDifference(25, 20)</code> usando los argumentos.</td><td><strong>0,35</strong> si calcula correctamente 5 en este caso y lo muestra, pero la función no lo devuelve como número.</td></tr>
+          <tr><th scope="row">Segunda edad mayor</th><td>0,70</td><td>Devuelve 5 para <code>loveDifference(20, 25)</code> usando los argumentos.</td><td><strong>0,35</strong> si calcula la diferencia y obtiene −5 con las edades invertidas, o muestra 5 sin devolverlo como número.</td></tr>
+          <tr><th scope="row">Edades iguales</th><td>0,70</td><td>Devuelve 0 para <code>loveDifference(30, 30)</code> usando los argumentos.</td><td><strong>0,35</strong> si calcula 0 y lo muestra, pero la función no lo devuelve como número.</td></tr>
+          <tr><th scope="row">Edades superiores</th><td>0,70</td><td>Devuelve 20 para <code>loveDifference(100, 80)</code> usando los argumentos.</td><td><strong>0,35</strong> si calcula 20 y lo muestra, pero la función no lo devuelve como número.</td></tr>
       </tbody>
     </table>
     <p>Consulta la <a href="../RUBRICA.md">rúbrica completa de la UF1842</a>.</p>
