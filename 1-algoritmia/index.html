@@ -4,65 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Algoritmia · Diferencia de edad</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 1.25rem;
-      font: 1rem/1.6 system-ui, sans-serif;
-      color: #233244;
-      background: #f3f6fa;
-    }
-
-    main {
-      max-width: 46rem;
-      margin: 1rem auto;
-      padding: clamp(1rem, 4vw, 2rem);
-      border: 1px solid #d5deea;
-      border-radius: 0.75rem;
-      background: white;
-    }
-
-    h1, h2 {
-      margin-bottom: 0.5rem;
-      line-height: 1.25;
-      color: #173a62;
-    }
-
-    h1 {
-      margin-top: 0;
-    }
-
-    p, ol, ul {
-      margin-top: 0.5rem;
-    }
-
-    ol, ul {
-      padding-left: 1.5rem;
-    }
-
-    li + li {
-      margin-top: 0.35rem;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    th, td {
-      padding: 0.4rem;
-      border: 1px solid #d5deea;
-      text-align: left;
-      vertical-align: top;
-    }
-
-    code, kbd {
-      padding: 0.1em 0.35em;
-      border-radius: 0.25rem;
-      background: #edf2f8;
-      overflow-wrap: anywhere;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main>
@@ -94,14 +36,15 @@
           <tr><th scope="row">Edades superiores</th><td>0,70</td><td>Devuelve 20 para <code>loveDifference(100, 80)</code> usando los argumentos.</td><td><strong>0,35</strong> si calcula 20 y lo muestra, pero la función no lo devuelve como número.</td></tr>
       </tbody>
     </table>
-    <p>Consulta la <a href="../RUBRICA.md">rúbrica completa de la UF1842</a>.</p>
 
     <h2>Bonus opcional · No puntuable</h2>
     <p>Intenta implementar la función en una sola línea.</p>
   </main>
   <script>
+    
     function loveDifference(age1, age2) {
       // Escribe aquí tu código dentro de la función.
+
     }
 
     console.log("Primera edad mayor (esperado: 5):", loveDifference(25, 20));
